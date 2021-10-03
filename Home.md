@@ -14,11 +14,15 @@ Not Discovery is also designed to help patients find doctors to assist them with
 * Patient login / registration 
 * All user information is stored securely in the database
 * Password hashing for extra security
-* A welcome page for doctors where they can see notes from their last appointment
-* A welcome page for patients where they can see the last appointment they booked with a doctor 
+* A welcome page for doctors where they can see notes from their last appointment and any upcoming appointments
+* A welcome page for patients where they can see upcoming appointment they have booked with a doctor 
 * Doctors have the ability to generate an appointment form on the platform
 * Patients have the ability  to booking an appointment with a doctor of their choice for a particular medical issue they may be experiencing
-* Doctors have the ability to show they availability over a certain period of time and specify if they would like to consult with patients for one hour or half an hour
+* Doctors have the ability to show they availability over a certain period of time and specify if they would like to consult with patients for one hour or half an hour basis
+* Displaying a list of upcoming appointments on the home page for a doctor and patient
+* Implementation of doctors appointment form to the appointments that a patient makes
+* An "Appointment History" where doctors and patients can view a list of recent appointments 
+* When a booking has been made, a message is sent to the doctor and the patient in the form of an email
 * Users can reset their password if necessary
 * Settings page for the users convenience 
 * Help page in case user is in need of extra assistance or online support
