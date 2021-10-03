@@ -25,6 +25,7 @@ Not Discovery is also designed to help patients find doctors to assist them with
 * When a booking has been made, a message is sent to the doctor and the patient in the form of an email
 * Users can reset their password if necessary
 * Settings page for the users convenience 
+* Additions to the setting page include: viewing personal information, privacy policy, reset password and a logout function
 * Help page in case user is in need of extra assistance or online support
 
 
