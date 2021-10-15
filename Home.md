@@ -23,10 +23,14 @@ Not Discovery is also designed to help patients find doctors to assist them with
 * Implementation of doctors appointment form to the appointments that a patient makes
 * An "Appointment History" where doctors and patients can view a list of recent appointments 
 * When a booking has been made, a message is sent to the doctor and the patient in the form of an email
+* Doctors and patients have the ability to cancel an appointment 
+* Doctors and patients are notified when an appointment has been missed
+* Implementation of a "forget password" feature
 * Users can reset their password if necessary
 * Settings page for the users convenience 
 * Additions to the setting page include: viewing personal information, privacy policy, reset password and a logout function
 * Help page in case user is in need of extra assistance or online support
+* Improvements to user interface and overall design of both the app and the website
 
 
 **For more information please see our project document:**
