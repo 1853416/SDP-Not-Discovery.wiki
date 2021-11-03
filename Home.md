@@ -34,7 +34,7 @@ Not Discovery is also designed to help patients find doctors to assist them with
 
 
 **For more information please see our project document:**
-https://github.com/1853416/SDP-Not-Discovery/tree/main/Project%20Document
+https://github.com/1853416/SDP-Not-Discovery/blob/main/Project%20Document/Project%20Document.pdf
 
 
 **For more details and to track our progress, please see:**
