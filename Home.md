@@ -11,18 +11,19 @@ Not Discovery is also designed to help patients find doctors to assist them with
 
 
 ### **Some of our feature include:**
+* A welcome page where a user can specify if they are a patient or a doctor
 * Doctor login / registration
 * Patient login / registration 
 * All user information is stored securely in the database
 * Password hashing for extra security
-* A welcome page for doctors where they can see notes from their last appointment and any upcoming appointments
-* A welcome page for patients where they can see upcoming appointment they have booked with a doctor 
+* A home page for doctors where they can see notes from their last appointment and any upcoming appointments
+* A home page for patients where they can see upcoming appointment they have booked with a doctor 
 * Doctors have the ability to generate an appointment form on the platform
 * Patients have the ability  to booking an appointment with a doctor of their choice for a particular medical issue they may be experiencing
 * Doctors have the ability to show they availability over a certain period of time and specify if they would like to consult with patients for one hour or half an hour basis
 * Displaying a list of upcoming appointments on the home page for a doctor and patient
-* Implementation of doctors appointment form to the appointments that a patient makes
-* An "Appointment History" where doctors and patients can view a list of recent appointments 
+* Implementation of doctor’s appointment form so that this form can later be viewed under appointment history on the patient and doctors side
+* An "Appointment History" where doctors and patients can view a list of previous appointments with the respective appointment form
 * When a booking has been made, a message is sent to the doctor and the patient in the form of an email
 * Doctors and patients have the ability to cancel an appointment 
 * Doctors and patients are notified when an appointment has been missed
